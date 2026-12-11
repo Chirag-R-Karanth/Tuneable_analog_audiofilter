@@ -1,0 +1,10 @@
+Tunable audio filter - low-frequency headroom check
+* 100 Hz, lowest cutoff preset, nominal and intentionally overdriven inputs.
+.param RSET=47k
+Vin in 0 SINE(0 {DRIVE} 100)
+.include filter_core.inc
+.step param DRIVE list 1 8
+.tran 10u 60m 30m 10u
+.meas tran output_max MAX V(out)
+.meas tran output_min MIN V(out)
+.end

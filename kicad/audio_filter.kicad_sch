@@ -1,0 +1,1502 @@
+(kicad_sch (version 20250114) (generator eeschema)
+(uuid "fa327c2b-157f-5c7a-86bb-8649c054109c") (paper "A4")
+(title_block (title "Three-setting audio low-pass filter") (rev "1.0"))
+(lib_symbols (symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Connector_Generic:Conn_02x03_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 1.27 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x03_Odd_Even"
+			(at 1.27 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_02x03_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 3.81 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Amplifier_Operational:TL072"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TL072"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual opamp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TL072_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL072_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL072_3_1"
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(text "Cutoff selection" (at 26.67 25.4 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "84a17367-29ae-508c-ba33-8574e8b61fd4"))
+(text "Install one shunt on JP1 and one on JP2 in the same row." (at 26.67 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "59b5700c-396c-5748-be4d-735544711c95"))
+(text "Pins 1–2: LOW     Pins 3–4: MID     Pins 5–6: HIGH" (at 26.67 33.02 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "23611442-0cd2-57ec-ad98-15b7eb4ba40a"))
+(wire (pts (xy 54.61 45.72) (xy 46.99 45.72)) (stroke (width 0) (type default)) (uuid "001fae68-3a82-577d-a7b3-68567f19b171"))
+(label "IN" (at 46.99 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6c493de5-7e99-5245-b90c-c55f45d9d58c"))
+(wire (pts (xy 62.23 45.72) (xy 69.85 45.72)) (stroke (width 0) (type default)) (uuid "f2e3f515-7749-5923-a2b5-1c54754532a2"))
+(label "A_LOW" (at 69.85 45.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5b495fa3-a0d6-565e-a75e-2c954f7d9937"))
+(symbol (lib_id "Device:R") (at 58.42 45.72 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "54159945-6c3b-56b9-a8c6-935821269aef") (property "Reference" "R1" (at 58.42 40.64 90) (effects (font (size 1.27 1.27)) ))(property "Value" "47.0k" (at 58.42 43.18 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 58.42 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 58.42 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 58.42 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e14acb2d-caff-5d33-bfde-091976bb17e1")) (pin "2" (uuid "8717a61f-cfaa-5103-9b6d-8b552f0dccc5")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R1") (unit 1)))))
+(wire (pts (xy 110.49 45.72) (xy 102.87 45.72)) (stroke (width 0) (type default)) (uuid "28eb06d4-845a-5df6-be39-946a412441a2"))
+(label "FILTER_IN" (at 102.87 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "63eea8f6-ecd7-583e-9d47-1dc9b02a8074"))
+(wire (pts (xy 118.11 45.72) (xy 125.73 45.72)) (stroke (width 0) (type default)) (uuid "3da95bc9-a794-50e2-8730-a839b55a3a76"))
+(label "B_LOW" (at 125.73 45.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "247a282d-0f29-57e7-a658-40f8d58228e2"))
+(symbol (lib_id "Device:R") (at 114.3 45.72 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "45179827-bd2a-50d7-9c99-3e6eeb948e7b") (property "Reference" "R4" (at 114.3 40.64 90) (effects (font (size 1.27 1.27)) ))(property "Value" "47.0k" (at 114.3 43.18 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 114.3 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 114.3 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 114.3 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c97688c3-42a2-5241-b108-88ba0df11c9b")) (pin "2" (uuid "eed96a44-6aea-58be-adf5-885863532400")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R4") (unit 1)))))
+(wire (pts (xy 54.61 58.42) (xy 46.99 58.42)) (stroke (width 0) (type default)) (uuid "58737817-1330-5143-9e3f-503c86339e2a"))
+(label "IN" (at 46.99 58.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5f9601a6-237e-5b31-bf21-ee0c713ee19f"))
+(wire (pts (xy 62.23 58.42) (xy 69.85 58.42)) (stroke (width 0) (type default)) (uuid "1a1f457c-1521-58cb-9292-1a147d6dbcb0"))
+(label "A_MID" (at 69.85 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e177aef5-baad-5bd9-b4d0-ed286ae35867"))
+(symbol (lib_id "Device:R") (at 58.42 58.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5ef84511-ed82-5deb-a9ad-bd54a4b42f1b") (property "Reference" "R2" (at 58.42 53.34 90) (effects (font (size 1.27 1.27)) ))(property "Value" "16.0k" (at 58.42 55.88 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0ecb80e1-84e2-54fd-8738-03e95c08b909")) (pin "2" (uuid "7054f848-f422-5d79-a96f-99f487ad9e2c")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R2") (unit 1)))))
+(wire (pts (xy 110.49 58.42) (xy 102.87 58.42)) (stroke (width 0) (type default)) (uuid "bfc2f0ae-26de-526f-bb3a-6d6359fefa9c"))
+(label "FILTER_IN" (at 102.87 58.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ec27ee4a-feb1-5673-bc4c-96a1d85fc224"))
+(wire (pts (xy 118.11 58.42) (xy 125.73 58.42)) (stroke (width 0) (type default)) (uuid "62a0b0ce-ba4a-52b2-ad98-c31f4b704da4"))
+(label "B_MID" (at 125.73 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2fe6c05f-29ab-5764-b645-13db2fc5746f"))
+(symbol (lib_id "Device:R") (at 114.3 58.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9f582e2f-73f3-551d-85a4-2232811f87a7") (property "Reference" "R5" (at 114.3 53.34 90) (effects (font (size 1.27 1.27)) ))(property "Value" "16.0k" (at 114.3 55.88 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 114.3 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 114.3 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 114.3 58.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "582703a1-1d31-51df-904b-c65d2244987b")) (pin "2" (uuid "125babce-2a45-5f82-a80b-0d1f4c43a500")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R5") (unit 1)))))
+(wire (pts (xy 54.61 71.12) (xy 46.99 71.12)) (stroke (width 0) (type default)) (uuid "15796c9c-0676-57fa-b7d7-936180d39364"))
+(label "IN" (at 46.99 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "48e9767e-3107-56f4-93f0-de78396027a3"))
+(wire (pts (xy 62.23 71.12) (xy 69.85 71.12)) (stroke (width 0) (type default)) (uuid "c09409a1-3eab-56e0-a153-ca57bbd7cc4e"))
+(label "A_HIGH" (at 69.85 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f4f4596c-456d-5149-9a0a-62dd89575c28"))
+(symbol (lib_id "Device:R") (at 58.42 71.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f8cf6d74-a9ae-55c7-a209-8dd565a49670") (property "Reference" "R3" (at 58.42 66.04 90) (effects (font (size 1.27 1.27)) ))(property "Value" "5.36k" (at 58.42 68.58 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 58.42 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 58.42 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 58.42 71.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "27966a8f-0fc2-561c-84df-2a59339d05b6")) (pin "2" (uuid "b118cf64-47a6-5d27-93ee-fe8f22be9dfb")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R3") (unit 1)))))
+(wire (pts (xy 110.49 71.12) (xy 102.87 71.12)) (stroke (width 0) (type default)) (uuid "8f340705-c490-55cc-9e4a-0cfdc0967b69"))
+(label "FILTER_IN" (at 102.87 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bd60cf12-74d6-5beb-99ba-6324d779071c"))
+(wire (pts (xy 118.11 71.12) (xy 125.73 71.12)) (stroke (width 0) (type default)) (uuid "c73426f5-ab72-507a-ba92-8a9c155a4d01"))
+(label "B_HIGH" (at 125.73 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2b19906b-890d-53bc-a902-ac3e2facca2d"))
+(symbol (lib_id "Device:R") (at 114.3 71.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "37f3f85f-1a9b-5aa9-879a-12cfeda6b7b1") (property "Reference" "R6" (at 114.3 66.04 90) (effects (font (size 1.27 1.27)) ))(property "Value" "5.36k" (at 114.3 68.58 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 114.3 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 114.3 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 114.3 71.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cb9c6974-979e-5302-bd19-f14af3316937")) (pin "2" (uuid "855ed8ab-57f6-566d-8e14-ebd389c199df")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R6") (unit 1)))))
+(wire (pts (xy 55.88 90.17) (xy 48.26 90.17)) (stroke (width 0) (type default)) (uuid "91a86ee3-60ef-5893-9df5-a6c4f4fc1f57"))
+(label "A_LOW" (at 48.26 90.17 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f55b140b-9631-5f99-bbc9-17a398d11ba5"))
+(wire (pts (xy 68.58 90.17) (xy 76.2 90.17)) (stroke (width 0) (type default)) (uuid "ec18a5d7-bd52-5db8-ba30-0793c1a525b2"))
+(label "FILTER_MID" (at 76.2 90.17 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d121d766-1d20-5ffe-b4dd-3289ef85d0f2"))
+(wire (pts (xy 55.88 92.71) (xy 48.26 92.71)) (stroke (width 0) (type default)) (uuid "2281e04d-a19d-5548-89a2-d08da68541f8"))
+(label "A_MID" (at 48.26 92.71 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0b0005ca-d655-5a9c-af0a-46c9686b2bde"))
+(wire (pts (xy 68.58 92.71) (xy 76.2 92.71)) (stroke (width 0) (type default)) (uuid "e4f7b3a8-6c9e-5720-8994-aade477fbb5d"))
+(label "FILTER_MID" (at 76.2 92.71 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ec6964d3-6401-586d-a0d5-6695ef94fb59"))
+(wire (pts (xy 55.88 95.25) (xy 48.26 95.25)) (stroke (width 0) (type default)) (uuid "a1c83781-3ea7-5b62-84bc-f019ef513b64"))
+(label "A_HIGH" (at 48.26 95.25 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a54ed741-c496-5672-bad4-f1743d33a063"))
+(wire (pts (xy 68.58 95.25) (xy 76.2 95.25)) (stroke (width 0) (type default)) (uuid "e5079455-1e49-50d6-be8a-bcb4b10f4900"))
+(label "FILTER_MID" (at 76.2 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f3f3b15-df31-5a8a-b19f-90097f7296f3"))
+(symbol (lib_id "Connector_Generic:Conn_02x03_Odd_Even") (at 60.96 92.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1786dbea-793f-5747-b371-1c82b9f98eca") (property "Reference" "JP1" (at 60.96 85.09 0) (effects (font (size 1.27 1.27)) ))(property "Value" "R1 cutoff" (at 60.96 87.63 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical" (at 60.96 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 60.96 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 60.96 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "600c182a-e017-5193-9196-b7247571764a")) (pin "2" (uuid "99b96346-c950-591b-8af8-cb13f924cb73")) (pin "3" (uuid "bc5acd4d-2365-5949-9065-e9f62e327913")) (pin "4" (uuid "54f4d25b-d05a-5ecb-9959-3996bee9b1e0")) (pin "5" (uuid "3a845837-065d-5b66-8e8a-832e334cd231")) (pin "6" (uuid "302f58c1-9093-5d4f-948c-8b77c4b48f7e")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "JP1") (unit 1)))))
+(wire (pts (xy 109.22 90.17) (xy 101.6 90.17)) (stroke (width 0) (type default)) (uuid "8f735c14-f17a-5808-bc23-2c6be66d0a2b"))
+(label "B_LOW" (at 101.6 90.17 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f8d3ef47-a31b-5e43-a333-f9ad1977e6c3"))
+(wire (pts (xy 121.92 90.17) (xy 129.54 90.17)) (stroke (width 0) (type default)) (uuid "1eb05ff0-2bea-52fa-bdeb-b602eb64068e"))
+(label "FILTER_MID" (at 129.54 90.17 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "de48ff53-77a0-5478-ae8d-628f2462f980"))
+(wire (pts (xy 109.22 92.71) (xy 101.6 92.71)) (stroke (width 0) (type default)) (uuid "95bd406a-aa46-5741-8b3f-e05807c9f885"))
+(label "B_MID" (at 101.6 92.71 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "71a60b80-8bc8-563a-b2f2-0290869880b4"))
+(wire (pts (xy 121.92 92.71) (xy 129.54 92.71)) (stroke (width 0) (type default)) (uuid "a1672ecd-80f0-52fe-b230-4f902faf3a5a"))
+(label "FILTER_MID" (at 129.54 92.71 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ca18ede8-e216-5af1-8dea-e6d5a68c2cb1"))
+(wire (pts (xy 109.22 95.25) (xy 101.6 95.25)) (stroke (width 0) (type default)) (uuid "0718ef04-c8f1-5a71-b27e-f5d38d6c5798"))
+(label "B_HIGH" (at 101.6 95.25 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4a5df14a-a5af-5ded-89d3-78346ccb9b27"))
+(wire (pts (xy 121.92 95.25) (xy 129.54 95.25)) (stroke (width 0) (type default)) (uuid "bf19647a-fbaf-5948-8816-76bc6445f33e"))
+(label "FILTER_MID" (at 129.54 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cc0dae9c-8aef-538d-b762-902c891c1944"))
+(symbol (lib_id "Connector_Generic:Conn_02x03_Odd_Even") (at 114.3 92.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2da577ff-520f-5145-9912-bba55fc66532") (property "Reference" "JP2" (at 114.3 85.09 0) (effects (font (size 1.27 1.27)) ))(property "Value" "R2 cutoff" (at 114.3 87.63 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical" (at 114.3 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 114.3 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 114.3 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bfc50e7a-fb34-58f2-8ca5-1bd661503d4a")) (pin "2" (uuid "33b8310c-a499-5086-ad65-d683de4594ea")) (pin "3" (uuid "b818143f-265c-5495-bb93-0edc5f47560a")) (pin "4" (uuid "2d243350-6017-5e53-be58-cfd9c1c56bf3")) (pin "5" (uuid "35609a26-41e5-597d-a34e-bbc55e35bf2c")) (pin "6" (uuid "db65df6b-8852-5299-a4d8-14834ec65524")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "JP2") (unit 1)))))
+(text "Input and output" (at 26.67 116.84 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "0f4e5d29-6004-5a51-92ee-09bc28ae7952"))
+(wire (pts (xy 45.72 132.08) (xy 38.1 132.08)) (stroke (width 0) (type default)) (uuid "b4e2bf9c-f57b-5ab9-8f9e-99c73b923283"))
+(label "IN" (at 38.1 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "90a8c250-b543-59a6-88f5-04605740d210"))
+(wire (pts (xy 45.72 134.62) (xy 38.1 134.62)) (stroke (width 0) (type default)) (uuid "74ab8e2c-8664-5cb5-b30e-e5bd03e35eb2"))
+(label "GND" (at 38.1 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "eb816ed2-8d87-5819-948b-5d0d42a0b097"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 50.8 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "16c4925b-1170-5f83-9561-8cc2e18a0c3d") (property "Reference" "J1" (at 50.8 123.19 0) (effects (font (size 1.27 1.27)) ))(property "Value" "LINE IN" (at 50.8 125.73 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 50.8 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 132.08 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "999114b4-d0af-5025-bccd-4dd5d1b3d8c3")) (pin "2" (uuid "20f164d5-5fc1-59b9-bdcd-b5c0f927f686")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "J1") (unit 1)))))
+(wire (pts (xy 101.6 132.08) (xy 93.98 132.08)) (stroke (width 0) (type default)) (uuid "033cc448-e4b8-5b3d-8e6f-4a19bc376846"))
+(label "LINE_OUT" (at 93.98 132.08 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e9691866-c4c4-57bb-91f1-8896bed9e062"))
+(wire (pts (xy 101.6 134.62) (xy 93.98 134.62)) (stroke (width 0) (type default)) (uuid "e9f9da72-554c-54cb-8391-05eb170c7606"))
+(label "GND" (at 93.98 134.62 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "efc780a0-0320-50bd-b980-4cc42e4c20a8"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 106.68 132.08 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cf9c922f-a35d-5567-8414-0cb9050c3950") (property "Reference" "J2" (at 106.68 123.19 0) (effects (font (size 1.27 1.27)) ))(property "Value" "LINE OUT" (at 106.68 125.73 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 106.68 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 106.68 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 106.68 132.08 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b52844f6-164d-5556-8ee8-5b48dfa9fd6a")) (pin "2" (uuid "03c9dc59-1abb-5493-a001-0518f487549b")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "J2") (unit 1)))))
+(text "Unity-gain Sallen–Key stage" (at 157.48 25.4 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "3091fe33-90e1-5b64-9ff9-c1eac7c45229"))
+(wire (pts (xy 200.66 44.45) (xy 208.28 44.45)) (stroke (width 0) (type default)) (uuid "d161be1d-08dd-5f62-9877-1488cb89e459"))
+(label "FILTER_OUT" (at 208.28 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "63946e41-e82a-5910-a159-f7a847abafaa"))
+(wire (pts (xy 185.42 46.99) (xy 177.8 46.99)) (stroke (width 0) (type default)) (uuid "c7eb952e-76d3-5035-88fb-f3aa315b53a1"))
+(label "FILTER_OUT" (at 177.8 46.99 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "12e6a813-5273-59a8-98de-d0ad018b449b"))
+(wire (pts (xy 185.42 41.91) (xy 177.8 41.91)) (stroke (width 0) (type default)) (uuid "09c182b1-86f0-5b70-a4f9-12ae16063daf"))
+(label "FILTER_IN" (at 177.8 41.91 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d48e613f-ebc4-591e-bdb3-1c69c7e79fe2"))
+(symbol (lib_id "Amplifier_Operational:TL072") (at 193.04 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cabe032d-6b37-5159-89c0-d434a78dee88") (property "Reference" "U1" (at 193.04 36.83 0) (effects (font (size 1.27 1.27)) ))(property "Value" "TL072" (at 193.04 39.37 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-8_W7.62mm" (at 193.04 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 193.04 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 193.04 44.45 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5f6502c0-3a23-5c5b-9351-56653d94aa5d")) (pin "2" (uuid "61991b33-b49a-58f3-be07-87094bcb8555")) (pin "3" (uuid "8e252726-0f01-559c-8435-61cc309fc7b0")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "U1") (unit 1)))))
+(wire (pts (xy 245.11 44.45) (xy 237.49 44.45)) (stroke (width 0) (type default)) (uuid "0fb324e1-fbaa-572f-a46b-5a353da6620a"))
+(label "FILTER_OUT" (at 237.49 44.45 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9a482954-0ba9-5af1-8607-dfa442bf4bbb"))
+(wire (pts (xy 252.73 44.45) (xy 260.35 44.45)) (stroke (width 0) (type default)) (uuid "69aec67a-a7c5-579c-bc05-45e8e97c5b91"))
+(label "LINE_OUT" (at 260.35 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c6038e1e-b974-529b-aafc-3795f419ca6b"))
+(symbol (lib_id "Device:R") (at 248.92 44.45 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2f8e13cc-e85f-5b41-8365-dde2b9f8daf6") (property "Reference" "R7" (at 248.92 39.37 90) (effects (font (size 1.27 1.27)) ))(property "Value" "100" (at 248.92 41.91 90) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 248.92 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 248.92 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 248.92 44.45 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b663d9d0-739a-51b0-a7d1-b45ec38d64d2")) (pin "2" (uuid "40bc270f-8e14-507d-a54a-d316b864e453")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "R7") (unit 1)))))
+(wire (pts (xy 172.72 68.58) (xy 172.72 63.5)) (stroke (width 0) (type default)) (uuid "cc7ce7c9-a213-55d0-81ab-497a896e64f3"))
+(label "FILTER_MID" (at 172.72 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4b238f73-17a7-5ee3-9923-d3e566de5cb5"))
+(wire (pts (xy 172.72 76.2) (xy 172.72 81.28)) (stroke (width 0) (type default)) (uuid "86f7e4c2-6402-57c9-9c80-bda109cdf8bc"))
+(label "FILTER_OUT" (at 172.72 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "68918909-f229-524a-a993-e6bcf0a7b50e"))
+(symbol (lib_id "Device:C") (at 172.72 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "52623c9b-a329-50d4-a6de-38e1203a157c") (property "Reference" "C1" (at 179.07 71.12 0) (effects (font (size 1.27 1.27)) ))(property "Value" "10n" (at 179.07 73.66 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6698ee21-0e65-5922-9af4-ad5870cfb6fb")) (pin "2" (uuid "7852df16-b60b-507e-a099-cf9a399896d6")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C1") (unit 1)))))
+(wire (pts (xy 201.93 68.58) (xy 201.93 63.5)) (stroke (width 0) (type default)) (uuid "4a197652-ff63-55e3-bad6-def5b4b083b6"))
+(label "FILTER_MID" (at 201.93 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8011e857-9295-54ec-99a2-f2496698d857"))
+(wire (pts (xy 201.93 76.2) (xy 201.93 81.28)) (stroke (width 0) (type default)) (uuid "94527f7c-d0c2-5df0-bda5-deb73bfd881f"))
+(label "FILTER_OUT" (at 201.93 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "66275300-1946-5126-9345-cdbc2f90fe2b"))
+(symbol (lib_id "Device:C") (at 201.93 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "64e1c47d-61a0-5406-a9fc-d1f09f788a1c") (property "Reference" "C2" (at 208.28 71.12 0) (effects (font (size 1.27 1.27)) ))(property "Value" "3.9n" (at 208.28 73.66 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2" (at 201.93 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 201.93 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 201.93 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "26d1797b-f499-5378-b222-c5f2cc0321a8")) (pin "2" (uuid "74edd37f-3ace-52a8-ad84-274528c9c7cf")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C2") (unit 1)))))
+(wire (pts (xy 231.14 68.58) (xy 231.14 63.5)) (stroke (width 0) (type default)) (uuid "058fac8d-fb03-525e-a088-9471f290b32a"))
+(label "FILTER_IN" (at 231.14 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "61c38436-5daa-52b1-8a1d-763da3f44290"))
+(wire (pts (xy 231.14 76.2) (xy 231.14 81.28)) (stroke (width 0) (type default)) (uuid "13bf0d5a-1977-55cb-b0f6-e58379d29a74"))
+(label "GND" (at 231.14 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2f5fcfe2-5734-51b4-aeb6-7838b7fe7fcc"))
+(symbol (lib_id "Device:C") (at 231.14 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ac3c0331-f22d-54cf-981d-06c19be10438") (property "Reference" "C3" (at 237.49 71.12 0) (effects (font (size 1.27 1.27)) ))(property "Value" "4.7n" (at 237.49 73.66 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2" (at 231.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 231.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 231.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "02d5c445-eda6-57ab-93be-f6d2144edbc1")) (pin "2" (uuid "62cbf444-5831-5d2a-b37e-14889fc0f721")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C3") (unit 1)))))
+(wire (pts (xy 260.35 68.58) (xy 260.35 63.5)) (stroke (width 0) (type default)) (uuid "728aea95-1f40-571c-8596-e374526f932b"))
+(label "FILTER_IN" (at 260.35 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3ccd303b-c7cd-523d-bae8-0352d9780db6"))
+(wire (pts (xy 260.35 76.2) (xy 260.35 81.28)) (stroke (width 0) (type default)) (uuid "169082cd-31de-5f17-a1e7-fac082eeb5c5"))
+(label "GND" (at 260.35 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2bdd5829-fd56-57bf-b73a-f4d775aeb641"))
+(symbol (lib_id "Device:C") (at 260.35 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "223b9d1e-c1b2-57f7-b29a-bcb136858436") (property "Reference" "C4" (at 266.7 71.12 0) (effects (font (size 1.27 1.27)) ))(property "Value" "2.2n" (at 266.7 73.66 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2" (at 260.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 260.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 260.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7572c3a5-46fd-5092-a76e-9a814645906b")) (pin "2" (uuid "e42e1ee5-f1cb-581a-9cb0-675a3e812e42")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C4") (unit 1)))))
+(text "Unused amp wired as a grounded follower." (at 157.48 95.25 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a7295065-04eb-59ba-9f54-207f2e761d88"))
+(wire (pts (xy 185.42 105.41) (xy 177.8 105.41)) (stroke (width 0) (type default)) (uuid "8675795c-2290-50a1-8c66-a1162ea669fa"))
+(label "GND" (at 177.8 105.41 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f5c83297-7c15-5648-a48f-c3bd8a5c0c83"))
+(wire (pts (xy 185.42 110.49) (xy 177.8 110.49)) (stroke (width 0) (type default)) (uuid "bae8f80d-a1b5-5e39-af1e-f76bdc083378"))
+(label "U1B_FB" (at 177.8 110.49 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1ef2130d-b163-5d3f-b63e-af4ea7a04b56"))
+(wire (pts (xy 200.66 107.95) (xy 208.28 107.95)) (stroke (width 0) (type default)) (uuid "50d86552-30e9-50e5-81dc-9c375b537dfd"))
+(label "U1B_FB" (at 208.28 107.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a3013ae9-6c5a-53dc-9e65-4ab73bf2627d"))
+(symbol (lib_id "Amplifier_Operational:TL072") (at 193.04 107.95 0) (unit 2) (in_bom yes) (on_board yes) (dnp no) (uuid "7788ac6c-bef7-5d1c-a636-666f42a1781b") (property "Reference" "U1" (at 193.04 100.33 0) (effects (font (size 1.27 1.27)) ))(property "Value" "TL072" (at 193.04 102.87 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-8_W7.62mm" (at 193.04 107.95 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 193.04 107.95 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 193.04 107.95 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "5" (uuid "e4f319da-f40b-595e-b154-30cd3d1da149")) (pin "6" (uuid "54e82c9f-e9b0-5717-8d58-d799242c16ed")) (pin "7" (uuid "6c2022d9-2c36-580e-be90-6e8ae0f6dc9b")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "U1") (unit 2)))))
+(text "Split power supply" (at 26.67 153.67 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "fc3f2b63-76c6-545f-9a98-f7f045635755"))
+(wire (pts (xy 52.07 171.45) (xy 44.45 171.45)) (stroke (width 0) (type default)) (uuid "8624330c-503a-5649-97e9-5df65db0bfa4"))
+(label "+9V" (at 44.45 171.45 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9254e606-2118-5855-9c7e-e508e5a3e91e"))
+(wire (pts (xy 52.07 173.99) (xy 44.45 173.99)) (stroke (width 0) (type default)) (uuid "3e3df39d-549a-5958-91e4-07653e1b8865"))
+(label "GND" (at 44.45 173.99 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "accb1698-393f-5434-9467-2fcc4469dc43"))
+(wire (pts (xy 52.07 176.53) (xy 44.45 176.53)) (stroke (width 0) (type default)) (uuid "c9a0c6a2-140d-50f5-99c7-682341462532"))
+(label "-9V" (at 44.45 176.53 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1bd4a3a8-c55d-56ab-8a82-fbb123f7423b"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 57.15 173.99 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "63a6787a-72fc-5e71-939c-80c48b24b2e6") (property "Reference" "J3" (at 57.15 165.1 0) (effects (font (size 1.27 1.27)) ))(property "Value" "±9 V DC" (at 57.15 167.64 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 57.15 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 57.15 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 57.15 173.99 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f8d283f8-574f-561f-ad01-1616b0f61bff")) (pin "2" (uuid "624d8f32-ff63-592a-9f7e-598bde60c02a")) (pin "3" (uuid "feb01d27-e077-5567-a85c-8be7d2a07258")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "J3") (unit 1)))))
+(wire (pts (xy 78.74 176.53) (xy 78.74 179.07)) (stroke (width 0) (type default)) (uuid "a4572342-8103-5ba2-a4af-acab55274aec"))
+(label "+9V" (at 78.74 179.07 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c5ef4819-a114-5a2e-af4a-f55867e28e04"))
+(symbol (lib_id "power:PWR_FLAG") (at 78.74 176.53 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "34c09f7c-635e-52e2-bb2b-094b1b24c672") (property "Reference" "#FLG001" (at 78.74 171.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "PWR_FLAG" (at 78.74 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "" (at 78.74 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 78.74 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 78.74 176.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bf86265b-721c-56d0-a765-9ddb2dbd0779")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "#FLG001") (unit 1)))))
+(wire (pts (xy 91.44 176.53) (xy 91.44 179.07)) (stroke (width 0) (type default)) (uuid "f79f1d16-960d-520d-bf09-715b834cae55"))
+(label "GND" (at 91.44 179.07 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f0bddf0d-b361-5a51-8eb4-9c7aa04f6416"))
+(symbol (lib_id "power:PWR_FLAG") (at 91.44 176.53 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "85352fb1-733d-5708-9794-461c3417100c") (property "Reference" "#FLG002" (at 91.44 171.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "PWR_FLAG" (at 91.44 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "" (at 91.44 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 91.44 176.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f34c1d35-b1e8-5108-b2f8-c4f5989f732f")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "#FLG002") (unit 1)))))
+(wire (pts (xy 104.14 176.53) (xy 104.14 179.07)) (stroke (width 0) (type default)) (uuid "721a5f0c-fba0-5c73-821c-61b7b18df9ee"))
+(label "-9V" (at 104.14 179.07 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "21f0d784-7d06-5d13-affd-f4b82d71a28d"))
+(symbol (lib_id "power:PWR_FLAG") (at 104.14 176.53 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "37802748-e9ca-54ef-a088-697f0b99d057") (property "Reference" "#FLG003" (at 104.14 171.45 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "PWR_FLAG" (at 104.14 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "" (at 104.14 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 104.14 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 104.14 176.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d2f01666-9cae-5b7f-9b49-e1eadb4a8704")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "#FLG003") (unit 1)))))
+(wire (pts (xy 121.92 166.37) (xy 121.92 161.29)) (stroke (width 0) (type default)) (uuid "41a89e19-ecc8-58d3-a622-b5229832d18b"))
+(label "+9V" (at 121.92 161.29 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d2c7ce70-4343-5b3e-a591-cf4d357f2d93"))
+(wire (pts (xy 121.92 181.61) (xy 121.92 186.69)) (stroke (width 0) (type default)) (uuid "3c4b8b7f-656b-5079-8930-ba08c379a864"))
+(label "-9V" (at 121.92 186.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "75cee2ce-9014-5291-b4ba-9cd7beb17134"))
+(symbol (lib_id "Amplifier_Operational:TL072") (at 124.46 173.99 0) (unit 3) (in_bom yes) (on_board yes) (dnp no) (uuid "47df522a-1086-515b-88db-577c0073de53") (property "Reference" "U1" (at 128.27 173.99 0) (effects (font (size 1.27 1.27)) ))(property "Value" "TL072" (at 128.27 176.53 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Package_DIP:DIP-8_W7.62mm" (at 124.46 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 124.46 173.99 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 124.46 173.99 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "8" (uuid "bd42276b-e21e-5e1c-9927-538fa9900c1a")) (pin "4" (uuid "1ac4fbd5-8d34-5463-a753-d58ad5c3e9f8")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "U1") (unit 3)))))
+(text "Supply decoupling" (at 157.48 125.73 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "11e6746a-9793-510c-8363-b28765fa12e0"))
+(wire (pts (xy 162.56 139.7) (xy 162.56 134.62)) (stroke (width 0) (type default)) (uuid "b9f2029e-12e6-5916-8cc4-5d484d85a947"))
+(label "+9V" (at 162.56 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ece8088b-b97d-5ea8-85bd-4d04819657cf"))
+(wire (pts (xy 162.56 147.32) (xy 162.56 152.4)) (stroke (width 0) (type default)) (uuid "369fed01-2cf0-5418-a829-9cee261e8179"))
+(label "GND" (at 162.56 152.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cfeaf4e4-be03-58f2-9f9a-80abcc69b444"))
+(symbol (lib_id "Device:C") (at 162.56 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a53dba19-cd86-5910-b1cd-6e6ded064a40") (property "Reference" "C5" (at 168.91 142.24 0) (effects (font (size 1.27 1.27)) ))(property "Value" "100n" (at 168.91 144.78 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 162.56 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 162.56 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 162.56 143.51 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7e2cf7d8-f470-5fe1-8f31-45cada858934")) (pin "2" (uuid "381d81c9-482f-5fe0-99ad-6ad6c4ef11f4")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C5") (unit 1)))))
+(wire (pts (xy 191.77 139.7) (xy 191.77 134.62)) (stroke (width 0) (type default)) (uuid "8477b103-dd96-5b80-8392-ec2d9cd27665"))
+(label "GND" (at 191.77 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "37e084f7-59bc-5570-8d97-c9f1586bd9ee"))
+(wire (pts (xy 191.77 147.32) (xy 191.77 152.4)) (stroke (width 0) (type default)) (uuid "cbdc20a6-12b9-5c7d-9450-034e6ff8a7d2"))
+(label "-9V" (at 191.77 152.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9a26ffb5-50a8-5ea3-9e18-85da02308aef"))
+(symbol (lib_id "Device:C") (at 191.77 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6d4b906d-eb0e-51e8-a7b5-ba62956b8738") (property "Reference" "C6" (at 198.12 142.24 0) (effects (font (size 1.27 1.27)) ))(property "Value" "100n" (at 198.12 144.78 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 191.77 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 191.77 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 191.77 143.51 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "733393b7-3762-5383-8009-96bdae8ffcfd")) (pin "2" (uuid "2d0843c6-df07-569c-8a12-bc978100ad0f")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C6") (unit 1)))))
+(wire (pts (xy 220.98 139.7) (xy 220.98 134.62)) (stroke (width 0) (type default)) (uuid "107ae903-3e62-5030-9da7-e8745b412f00"))
+(label "+9V" (at 220.98 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2edc12dc-9808-562b-80ca-6fada5b89098"))
+(wire (pts (xy 220.98 147.32) (xy 220.98 152.4)) (stroke (width 0) (type default)) (uuid "e66292d0-ab5b-5e15-a717-430dc1590d25"))
+(label "GND" (at 220.98 152.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "509103e2-5995-5c51-8a7e-70193b111e13"))
+(symbol (lib_id "Device:C_Polarized") (at 220.98 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7cbc1ddc-703a-5317-a451-07ecffddcdf5") (property "Reference" "C7" (at 227.33 142.24 0) (effects (font (size 1.27 1.27)) ))(property "Value" "10u/25V" (at 227.33 144.78 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 220.98 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 220.98 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 220.98 143.51 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5fac8ab9-2e59-510c-a4a4-6f4d619a2e2a")) (pin "2" (uuid "13e60b89-e9c1-5a52-843c-646ccb00ca74")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C7") (unit 1)))))
+(wire (pts (xy 250.19 139.7) (xy 250.19 134.62)) (stroke (width 0) (type default)) (uuid "b5f54c38-9253-5661-a426-2396978f6a46"))
+(label "GND" (at 250.19 134.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9e335be0-405e-525b-ba7b-597c481f5760"))
+(wire (pts (xy 250.19 147.32) (xy 250.19 152.4)) (stroke (width 0) (type default)) (uuid "d5f43569-a29c-58cf-a88f-393b836acbdd"))
+(label "-9V" (at 250.19 152.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea1de3f7-2485-5526-8b03-f193c0f9aa75"))
+(symbol (lib_id "Device:C_Polarized") (at 250.19 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8c7df91a-e08c-523b-a23c-826486221a94") (property "Reference" "C8" (at 256.54 142.24 0) (effects (font (size 1.27 1.27)) ))(property "Value" "10u/25V" (at 256.54 144.78 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 250.19 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 250.19 143.51 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 250.19 143.51 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "db9113bd-c3b8-526f-b355-5435298abb17")) (pin "2" (uuid "96e5ed91-d800-5b52-bb83-fea335eab9b8")) (instances (project "audio_filter" (path "/fa327c2b-157f-5c7a-86bb-8649c054109c" (reference "C8") (unit 1)))))
+(text "C8 positive lead goes to GND." (at 157.48 158.75 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6e717c0e-6c2c-5a01-b49c-c74dbaf1c772"))
+)

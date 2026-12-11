@@ -1,0 +1,6 @@
+Tunable audio filter - small-signal frequency response
+Vin in 0 DC 0 AC 1
+.include filter_core.inc
+.step param RSET list 47k 16k 5.36k
+.ac dec 100 10 100k
+.end
