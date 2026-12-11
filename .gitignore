@@ -1,0 +1,14 @@
+# MATLAB and Simulink generated files
+*.asv
+*.slxc
+slprj/
+
+# SPICE simulation output
+*.raw
+*.log
+*.op.raw
+
+# KiCad local state and backups
+*.kicad_prl
+*.lck
+*-backups/
