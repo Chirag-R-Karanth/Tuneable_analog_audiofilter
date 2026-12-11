@@ -12,3 +12,6 @@ slprj/
 *.kicad_prl
 *.lck
 *-backups/
+
+# Generated Simulink models
+/matlab/audio_filter_*Hz.slx

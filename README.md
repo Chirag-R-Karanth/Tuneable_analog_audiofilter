@@ -8,11 +8,15 @@ A mono, second-order Sallen–Key low-pass filter for line-level audio. Three se
 | Mid | 16 kΩ | 1.019 kHz | Bass and lower mids |
 | High | 5.36 kΩ | 3.043 kHz | More speech clarity, with reduced treble |
 
+![Magnitude response for the three cutoff settings, comparing the ideal transfer function and the TL072 model](docs/frequency-response.png)
+
+The plot overlays the ideal transfer function with the [TL072 simulation data](ltspice/ngspice_reference.csv). Bench measurements can be added with the MATLAB analysis script.
+
 ## Start here
 
 1. In [MATLAB](matlab/), change into the `matlab` directory and run `analyze_filter` to plot the response and estimate the effect of component tolerances. Run `build_filter_model(1000)` to create a Simulink model with a built-in chirp. The [MATLAB guide](matlab/README.md) shows how to run an audio clip and overlay measurement data.
 2. Follow the [LTspice guide](ltspice/) to fetch TI’s TL072 model and run the AC and transient decks. Compare the cutoff with the MATLAB prediction.
-3. Open the [KiCad design](kicad/) to review the schematic and layout. Prototype the mid setting with two fixed 16 kΩ resistors before installing the selector.
+3. Open the [KiCad design](kicad/) to review the schematic and layout. Prototype the mid setting with two fixed 16 kΩ resistors before using the selector. On the board, power off and place both shunts on the same row before changing the cutoff.
 4. Sweep the prototype using the [bench procedure](docs/bench.md). Overlay your measured gain with the model curves to see where they differ.
 
 ## Circuit design
