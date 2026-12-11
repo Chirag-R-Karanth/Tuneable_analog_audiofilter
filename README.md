@@ -29,6 +29,6 @@ f0   = 1 / (2π sqrt(R1 R2 C1 C2))
 Q    = sqrt(R1 R2 C1 C2) / [C2 (R1 + R2)]
 ```
 
-With equal resistors and nominal C₁ = 13.9 nF and C₂ = 6.9 nF, Q is 0.7097 and the −3 dB cutoff is within 0.4% of the natural frequency. The board uses 10 nF and 3.9 nF in parallel for C₁, and 4.7 nF and 2.2 nF in parallel for C₂. Doubling both series resistors halves the cutoff while leaving Q unchanged. Use matching resistor values for each setting. The TL072 drives a high-impedance line input through the 100 Ω series resistor.
+With equal resistors and nominal C₁ = 13.9 nF and C₂ = 6.9 nF, Q is 0.7097 and the −3 dB cutoff is within 0.4% of the natural frequency. On the PCB, the feedback pair C1/C2 implements C₁ with 10 nF and 3.9 nF. The pair C3/C4 implements C₂ with 4.7 nF and 2.2 nF. Doubling both series resistors halves the cutoff while leaving Q unchanged. Use matching resistor values for each setting. The TL072 drives a high-impedance line input through the 100 Ω series resistor.
 
 The ideal response is flat well below cutoff and approaches −40 dB per decade well above it. The physical circuit adds component tolerances, source and load impedance, and the finite bandwidth and output swing of the op-amp.
