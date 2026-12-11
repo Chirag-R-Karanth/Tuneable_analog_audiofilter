@@ -19,6 +19,8 @@ The plot overlays the ideal transfer function with the [TL072 simulation data](l
 3. Open the [KiCad design](kicad/) to review the schematic and layout. Prototype the mid setting with two fixed 16 kΩ resistors before using the selector. On the board, power off and place both shunts on the same row before changing the cutoff.
 4. Sweep the prototype using the [bench procedure](docs/bench.md). Overlay your measured gain with the model curves to see where they differ.
 
+The optional [OpenROAD cutoff selector](openroad/) implements the three settings as a digital block for a future board with analog switches. The example includes RTL, simulation, and a routed Nangate45 layout.
+
 ## Circuit design
 
 The input feeds two series resistors, R₁ then R₂, into the op-amp's noninverting input. The op-amp is wired as a voltage follower. C₁ connects the resistor junction to the op-amp output, before the 100 Ω output resistor. C₂ connects the noninverting input to ground.

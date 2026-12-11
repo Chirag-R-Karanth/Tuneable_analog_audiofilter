@@ -1,0 +1,6 @@
+create_clock -name clk -period 10.0 [get_ports clk]
+set_input_delay -clock clk -max 1.0 [get_ports {reset mode[*]}]
+set_input_delay -clock clk -min 0.0 [get_ports {reset mode[*]}]
+set_output_delay -clock clk -max 1.0 [get_ports {select_en[*]}]
+set_output_delay -clock clk -min 0.0 [get_ports {select_en[*]}]
+set_load 5.0 [get_ports {select_en[*]}]
